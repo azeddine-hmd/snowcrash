@@ -3,7 +3,7 @@
 Standard move: find everything tied to the next user.
 
 ```console
-level04@snowcrash:~$ find / -user flag04 -o -group flag04 2>/dev/null
+level04@snowcrash:~$ find / -user flag04 -o -group flag04 -o -group babel 2>/dev/null
 /home/flag04                              # no access
 /var/lib/babel/templates/template.m4
 /var/lib/babel/output.conf
